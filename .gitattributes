@@ -1,0 +1,9 @@
+* text=auto
+*.exe binary
+*.cmd -text
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.c text eol=lf
+*.cs text eol=lf
+*.md text eol=lf
+*.json text eol=lf

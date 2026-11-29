@@ -1,0 +1,38 @@
+[
+  {
+    "file": "python-3.14.10-embed-amd64.zip",
+    "directory": "python",
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-embed-amd64.zip",
+    "sha256": "90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea4159"
+  },
+  {
+    "file": "ctranslate2-4.9.1-cp314-cp314-win_amd64.whl",
+    "directory": "packages",
+    "url": "https://files.pythonhosted.org/packages/ac/a5/06de80bf530cc81f9514f7bd2e77a02e8826d61514ce715e4fe65b798882/ctranslate2-4.9.1-cp314-cp314-win_amd64.whl",
+    "sha256": "0da136e567f63fbb67cb6dcd9a0a4604aa4a79b7158fe4d37891819b7d4ecad3"
+  },
+  {
+    "file": "sentencepiece-0.2.3-cp314-cp314-win_amd64.whl",
+    "directory": "packages",
+    "url": "https://files.pythonhosted.org/packages/10/5f/54ded99266afba048f53d7cd0f6383178172415005dff5f298cb13786145/sentencepiece-0.2.3-cp314-cp314-win_amd64.whl",
+    "sha256": "0d1235ccd36c3e8c2021355258b47866c694a55003a89f00701c513eac1aef06"
+  },
+  {
+    "file": "numpy-2.5.5-cp314-cp314-win_amd64.whl",
+    "directory": "packages",
+    "url": "https://files.pythonhosted.org/packages/74/e2/494516771374b43060c1b778b371cba53d576abd3aee1275eecd73896e3b/numpy-2.5.5-cp314-cp314-win_amd64.whl",
+    "sha256": "20145b11776d2f7570cd61351b156a51d3a341822282095baa819d87272bc710"
+  },
+  {
+    "file": "pyyaml-6.0.4-cp314-cp314-win_amd64.whl",
+    "directory": "packages",
+    "url": "https://files.pythonhosted.org/packages/b4/b5/e5cf6ca786f8a5b9bd91e01fe8f2113300bc5628fcfdd3ca02d271970824/pyyaml-6.0.4-cp314-cp314-win_amd64.whl",
+    "sha256": "1d2f08c122727c86f8303bb1dd45159ca1de1f2d68798e671ec46974e321008e"
+  },
+  {
+    "file": "translate-en_zh-1_9.argosmodel",
+    "directory": "model",
+    "url": "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel",
+    "sha256": "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab"
+  }
+]
